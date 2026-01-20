@@ -1,0 +1,67 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+
+# PyCharm / VS Code
+.idea/
+.vscode/
+
+# =========================
+# Jupyter / IPython
+# =========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Jupyter cache / exports
+.profile_default/
+jupyter_runtime/
+
+# =========================
+# Model / data artifacts
+# =========================
+# Uncomment if you DON'T want to commit large models
+# app/models/
+# *.safetensors
+# *.bin
+
+# =========================
+# Torch / HF cache (local)
+# =========================
+.cache/
+.huggingface/
+torch_cache/
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
+*.bak

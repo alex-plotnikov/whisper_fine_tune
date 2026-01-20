@@ -1,0 +1,31 @@
+# PyTorch CUDA wheels
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+
+# HuggingFace stack (PyPI)
+transformers==4.41.2
+accelerate==0.30.1
+datasets==2.19.1
+
+# Audio
+librosa
+soundfile
+numpy<2.0
+
+# Метрики
+jiwer
+matplotlib
+
+# ONNX
+onnx
+onnxruntime-gpu
+
+# Web + API
+fastapi
+uvicorn
+streamlit
+numpy
+requests
+python-multipart

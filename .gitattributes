@@ -1,0 +1,9 @@
+# Whisper / HF models
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+
+# Tokenizer files
+vocab.json text
+merges.txt text
+tokenizer_config.json text
+special_tokens_map.json text
