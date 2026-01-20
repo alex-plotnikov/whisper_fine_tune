@@ -11,7 +11,7 @@ https://github.com/openai/whisper
 ## Выкачивание репы
 
 ```powershell
-git clone https://github.com/<user>/<repo>.git
+git clone https://github.com/alex-plotnikov/whisper_fine_tune.git
 cd whisper_finetune
 
 git lfs pull
